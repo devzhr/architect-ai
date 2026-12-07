@@ -1,0 +1,26 @@
+{
+  "name": "architect-ai",
+  "version": "0.1.0",
+  "description": "AI copilot for solution and enterprise architects: use-case framing, ADRs, NFRs, agentic reference architecture, roadmap, governance and AI business cases.",
+  "author": { "name": "devzhr" },
+  "homepage": "https://github.com/devzhr/architect-ai",
+  "repository": "https://github.com/devzhr/architect-ai",
+  "license": "MIT",
+  "keywords": ["architecture", "solution-architect", "enterprise-architect", "adr", "nfr", "c4", "archimate", "togaf", "agentic-ai", "rag", "mcp", "ai-governance"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "architect-ai",
+    "shortDescription": "Your architect copilot: business outcome first, then options, trade-offs and a decision.",
+    "longDescription": "architect-ai turns your agent into a trusted-advisor copilot for solution and enterprise architects. It asks for outcome, data, constraints and KPIs before proposing any technology, then produces framing sheets, ADRs, NFRs, C4/Mermaid diagrams, decision-point maps, roadmaps, RACI and ROI/TCO business cases.",
+    "developerName": "devzhr",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/devzhr/architect-ai",
+    "defaultPrompt": [
+      "/architect-ai frame this use case: an assistant for 2,000 customer service agents",
+      "/architect-ai write an ADR: managed platform vs custom RAG",
+      "/architect-ai where should AI live in our order-to-cash process?"
+    ],
+    "brandColor": "#4F46E5"
+  }
+}

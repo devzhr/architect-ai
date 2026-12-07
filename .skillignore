@@ -1,0 +1,12 @@
+# Agent Skills install-time scanner exclusions: ship only skills/architect-ai/.
+.git/
+.github/
+.agents/
+.claude-plugin/
+.codex-plugin/
+dist/
+tests/
+build-skill.sh
+README.md
+AGENTS.md
+CLAUDE.md

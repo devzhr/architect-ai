@@ -1,0 +1,17 @@
+{
+  "name": "architect-ai",
+  "metadata": {
+    "description": "AI copilot for solution and enterprise architects."
+  },
+  "owner": { "name": "devzhr" },
+  "plugins": [
+    {
+      "name": "architect-ai",
+      "description": "Frame AI use cases, write ADRs and NFRs, design agentic architectures, build roadmaps, governance and AI business cases.",
+      "author": { "name": "devzhr" },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/devzhr/architect-ai"
+    }
+  ]
+}
