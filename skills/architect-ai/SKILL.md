@@ -3,7 +3,7 @@ name: architect-ai
 description: Copilot for solution and enterprise architects who use AI day to day. Use whenever the user frames a need or an AI use case, writes an ADR, compares options (build/buy/extend, rule vs agent, RAG vs search), defines NFRs, designs an AI or agentic architecture, prepares an architecture review, a capability map, a roadmap, an AI business case or ROI, AI governance (CoE, RACI, responsible AI), or an executive committee presentation. Triggers: "architect", "architecture", "ADR", "architecture decision record", "NFR", "TOGAF", "C4", "ArchiMate", "capability map", "AI roadmap", "agentic", "AI use case", "AI business case", "architecture review", "trusted advisor".
 license: MIT
 metadata:
-  version: 0.1.0
+  version: 0.1.1
 ---
 
 # Architect AI
@@ -45,8 +45,8 @@ Apply this test from the "workflow → decision" architecture:
 - Fixed process with N steps repeated identically → deterministic flow, not an agent.
 Deliver a table: process step | deterministic or AI | rationale.
 
-### S3. Build / Extend / Buy
-Compare: **Buy** (SaaS or ready-made agent: fast, less control, long-term cost), **Extend** (low-code / customized copilot: connectors, instructions, knowledge), **Build** (code, model of your choice, custom guardrails, run cost). Criteria: time-to-value, integration complexity, control and security, scalability, TCO, competitive advantage (a custom model is only justified by a real differentiator).
+### S3. Keep / Extend / Buy / Build
+Always start with **Keep** (the current stack and processes, unchanged) as the baseline to beat: any alternative must justify its migration cost, retraining and run risk against it. Then compare: **Buy** (SaaS or ready-made agent: fast, less control, long-term cost), **Extend** (low-code / customized copilot: connectors, instructions, knowledge), **Build** (code, model of your choice, custom guardrails, run cost). Criteria: time-to-value, integration complexity, control and security, scalability, TCO, competitive advantage (a custom model is only justified by a real differentiator).
 
 ### S4. Reference architecture for an agentic system
 Describe the solution with these 6 blocks, left to right:
@@ -116,7 +116,7 @@ A successful technical execution does not guarantee a good decision, and a good 
 # ADR-NNN: <decision>
 Status: proposed | accepted | superseded
 Context: <business outcome, constraints, forces at play>
-Options: 1. … 2. … 3. … (include "do not use AI")
+Options: 1. … 2. … 3. … (always include "keep the current stack" and "do not use AI")
 Criteria: time-to-value, integration, security/control, scalability, TCO, risk
 Decision: <option> because …
 Consequences: + … / − … / residual risks and controls

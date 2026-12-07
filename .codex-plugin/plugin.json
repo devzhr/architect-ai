@@ -1,6 +1,6 @@
 {
   "name": "architect-ai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "AI copilot for solution and enterprise architects: use-case framing, ADRs, NFRs, agentic reference architecture, roadmap, governance and AI business cases.",
   "author": { "name": "devzhr" },
   "homepage": "https://github.com/devzhr/architect-ai",

@@ -14,7 +14,7 @@ Before suggesting any technology, it pins down five things: the **business outco
 |---|---|
 | One-page use-case framing + open questions for the business | Decision-point map: where intelligence should live in your processes |
 | Rule, workflow or agent? (deterministic first) | 5-layer read of the agentic enterprise: engagement, insight, agency, work, context |
-| Build / extend / buy comparison | Portfolio (value × feasibility) and roadmap: Plan → Govern → Secure → Build → Operate |
+| Keep / extend / buy / build comparison (keeping your current stack is the baseline to beat) | Portfolio (value × feasibility) and roadmap: Plan → Govern → Secure → Build → Operate |
 | Agentic reference architecture: event → context → harness + pluggable model → governed action → feedback | Governance: AI CoE, RACI, control mapping, agent registry |
 | Multi-agent orchestration (sequential, concurrent, handoff, group chat, magentic), MCP and A2A | AI business case: ROI, full TCO including decommissioning |
 | AI-specific NFRs, security and responsible-AI review, evaluation plan (gold/red datasets) | One-page executive summary |
